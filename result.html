@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Running Gait Analysis Result</title>
+</head>
+
+<body style="
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#2c3e50,#4ca1af);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+">
+
+<div style="
+background:white;
+padding:40px;
+border-radius:15px;
+width:520px;
+box-shadow:0px 10px 30px rgba(0,0,0,0.3);
+text-align:center;
+transition:0.4s;
+"
+onmouseover="this.style.transform='scale(1.03)'"
+onmouseout="this.style.transform='scale(1)'">
+
+<h1 style="color:#2c3e50;">Running Gait Analysis Result</h1>
+
+<hr>
+
+<div style="text-align:left;font-size:18px;line-height:1.8">
+
+<p><b>Average Knee Angle :</b> {{avg}}</p>
+
+<p><b>Minimum Angle :</b> {{min}}</p>
+
+<p><b>Maximum Angle :</b> {{max}}</p>
+
+<p><b>Flexion Range :</b> {{flexion}}</p>
+
+<p><b>Cadence :</b> {{cadence}}</p>
+
+<p><b>Total Steps :</b> {{steps}}</p>
+
+<p><b>Stride Length :</b> {{stride}}</p>
+
+<p><b>Foot Strike Pattern :</b> {{foot_strike}}</p>
+
+<p><b>CNN Running Classification :</b> {{cnn_result}}</p>
+
+<p>
+<b>Running Type :</b>
+
+<span style="
+padding:6px 14px;
+border-radius:8px;
+color:white;
+background:{{ 'green' if running_type=='Normal Running' else 'red' }};
+">
+{{running_type}}
+</span>
+
+</p>
+
+</div>
+
+<br>
+
+<div style="display:flex;justify-content:center;gap:15px">
+
+<a href="/score">
+<button style="
+padding:10px 20px;
+background:#ff5722;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.1)'"
+onmouseout="this.style.transform='scale(1)'">
+View Running Score
+</button>
+</a>
+
+<a href="/analysis">
+<button style="
+padding:10px 20px;
+background:#3f51b5;
+color:white;
+border:none;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.1)'"
+onmouseout="this.style.transform='scale(1)'">
+View Graph Analysis
+</button>
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

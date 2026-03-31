@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Running Graph Analysis</title>
+</head>
+
+<body style="
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#1d2671,#c33764);
+min-height:100vh;
+padding:40px;
+color:white;
+">
+
+<h1 style="
+text-align:center;
+margin-bottom:40px;
+animation: glow 2s infinite alternate;">
+Running Gait Graph Analysis
+</h1>
+
+
+<div style="
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+">
+
+<!-- Knee Graph -->
+
+<div style="
+background:white;
+color:black;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.4s;
+text-align:center;
+"
+onmouseover="this.style.transform='scale(1.05)'"
+onmouseout="this.style.transform='scale(1)'">
+
+<h2>Knee Angle Graph</h2>
+
+<img src="/static/knee_graph.png"
+style="
+width:450px;
+border-radius:8px;
+transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.08)'"
+onmouseout="this.style.transform='scale(1)'">
+
+</div>
+
+
+<!-- Step Graph -->
+
+<div style="
+background:white;
+color:black;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.4s;
+text-align:center;
+"
+onmouseover="this.style.transform='scale(1.05)'"
+onmouseout="this.style.transform='scale(1)'">
+
+<h2>Step Counter Visualization</h2>
+
+<img src="/static/step_graph.png"
+style="
+width:450px;
+border-radius:8px;
+transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.08)'"
+onmouseout="this.style.transform='scale(1)'">
+
+</div>
+
+
+<!-- Linear Regression -->
+
+<div style="
+background:white;
+color:black;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.4s;
+text-align:center;
+"
+onmouseover="this.style.transform='scale(1.05)'"
+onmouseout="this.style.transform='scale(1)'">
+
+<h2>Linear Regression Prediction</h2>
+
+<img src="/static/regression_graph.png"
+style="
+width:450px;
+border-radius:8px;
+transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.08)'"
+onmouseout="this.style.transform='scale(1)'">
+
+</div>
+
+
+<!-- Clustering -->
+
+<div style="
+background:white;
+color:black;
+padding:20px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.4s;
+text-align:center;
+"
+onmouseover="this.style.transform='scale(1.05)'"
+onmouseout="this.style.transform='scale(1)'">
+
+<h2>Running Pattern Clustering</h2>
+
+<img src="/static/cluster_graph.png"
+style="
+width:450px;
+border-radius:8px;
+transition:0.3s;
+"
+onmouseover="this.style.transform='scale(1.08)'"
+onmouseout="this.style.transform='scale(1)'">
+
+</div>
+
+</div>
+
+
+<!-- Back Button -->
+
+<div style="text-align:center;margin-top:40px;">
+
+<a href="/">
+
+<button style="
+background:linear-gradient(45deg,#ff512f,#dd2476);
+border:none;
+color:white;
+padding:14px 35px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+"
+onmouseover="
+this.style.transform='scale(1.1)';
+this.style.boxShadow='0 10px 25px rgba(0,0,0,0.5)';
+"
+onmouseout="
+this.style.transform='scale(1)';
+this.style.boxShadow='0 5px 15px rgba(0,0,0,0.3)';
+">
+
+Back to Home
+
+</button>
+
+</a>
+
+</div>
+
+
+<style>
+
+@keyframes glow{
+from{
+text-shadow:0 0 10px #00c6ff;
+}
+to{
+text-shadow:0 0 25px #ffffff;
+}
+}
+
+</style>
+
+</body>
+</html>

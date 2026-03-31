@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Processing</title>
+
+<script>
+setTimeout(function(){
+window.location.href="/result";
+},20000);
+</script>
+
+</head>
+
+<body style="text-align:center">
+
+<h2>Video Processing...</h2>
+
+<img src="{{ url_for('video_feed') }}" width="640">
+
+</body>
+</html>
